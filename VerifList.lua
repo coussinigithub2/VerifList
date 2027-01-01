@@ -3,6 +3,7 @@
 -- Checklist dans une fenetre deplacable (ImGui), 6 lignes par page,
 -- avec affichage discret des feux ToLiSS adapte au type d'avion
 -- et memoire de page/section par liste.
+-- il y a un lock pour éviter de faire des Home ou end.
 --
 -- Script  : G:\X-Plane 12\Resources\plugins\FlyWithLua\Scripts\VerifList.lua
 -- Listes  : G:\X-Plane 12\Resources\plugins\FlyWithLua\Scripts\Listes\*.txt
